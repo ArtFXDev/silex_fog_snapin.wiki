@@ -4,7 +4,7 @@
 To facilitate the deployment with fog, you can use the script "[attach-sync-conf-to-msi](https://github.com/ArtFXDev/silex_fog_snapin/blob/main/resilio/attach-sync-conf-to-msi.ps1)" with this command :
 ```powershell.exe -ExecutionPolicy Bypass -Noprofile ./attach-sync-conf-to-msi.ps1 -MSIPath .\Resilio-Connect-Agent_x64.msi -SyncConfPath .\sync.conf```
 
-This will give you only one .msi, and you can deploy it with snapin fog.
+This will give you only one .msi, and you can deploy it with fog snapin.
 
 
 ## How to make a clean uninstall of resilio ?
