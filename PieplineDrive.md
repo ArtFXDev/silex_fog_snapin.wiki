@@ -1,6 +1,4 @@
-# PipelineDrive
-
-Snapin for P drive for 5RN project.
+Snapin for P: drive for 5RN project.
 Only for 5RN computer.
 
 ## Why ?
