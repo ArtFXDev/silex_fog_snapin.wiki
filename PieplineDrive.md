@@ -12,5 +12,4 @@ When task is send to a blade, one command in task will create a P: in tars or an
  ┣ 📜set-drive-pipeline.bat // exec set-drive-pipeline.ps1
  ┣ 📜set-drive-pipeline.ps1 // replace marvin in shell:startup to add P: mapped on D:/PIPELINE
  ┗ 📜snapin.png  // screenshot of fog snapin
-
 ```
