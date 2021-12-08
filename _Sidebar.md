@@ -4,4 +4,4 @@
 🔧 Technical Documentation
 - [Resilio](https://github.com/ArtFXDev/silex_fog_snapin/wiki/Resilio)
 - [Rez](https://github.com/ArtFXDev/silex_fog_snapin/wiki/Rez)
-- [Rez](https://github.com/ArtFXDev/silex_fog_snapin/wiki/PieplineDrive)
+- [PieplineDrive](https://github.com/ArtFXDev/silex_fog_snapin/wiki/PieplineDrive)
